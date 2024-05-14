@@ -2,4 +2,4 @@
 ***
 2.[ CSE143 Notes](https://courses.cs.washington.edu/courses/cse143/23sp/notes/notes18.html)
 *** 
-3.[ TBD]()
+3.[ Assignment Calendar](https://courses.cs.washington.edu/courses/cse143/23sp/calendar.shtml)
