@@ -1,1 +1,1 @@
-Today I set up my lab and read the description of the project. I started to construct the method for the project based on the assignment description -> https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Resources-Used
+Today I set up my lab and read the description of the project. I started to construct the method for the project based on the [assignment description]( https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Resources-Used)
