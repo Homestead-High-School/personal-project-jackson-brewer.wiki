@@ -4,3 +4,4 @@
 |  0  | [Made my WIki and set up my Table Of Contents](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki)  |
 |  1  |  [Intro to project and started constructing methods](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Day-1)  |
 |  2  |  [Recursive Backtracking Notes](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Day-2)  |
+|  3  | [Started code](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Day-3)  |
