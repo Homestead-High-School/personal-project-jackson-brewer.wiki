@@ -7,4 +7,6 @@
 |  3  | [Started code](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Day-3)  |
 |  4  | [Set and Subtract methods](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Day-4)  |
 |  5 ~ 7  | [Started recursion method](https://github.com/Homestead-High-School/personal-project-jackson-brewer/wiki/Day-5-~-7) |
+|  8 ~ 10 | [Updated recursion method, added remove method]()  |
+
 
